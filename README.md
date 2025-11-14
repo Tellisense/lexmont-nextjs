@@ -1,4 +1,32 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Pixel Goat - Landing Page
+
+A modern, responsive landing page built with Next.js 16, TypeScript, and Tailwind CSS. This project is a conversion of a static HTML page into a fully functional Next.js application.
+
+## Features
+
+- **Fixed Header** with logo and CTA button
+- **Hero Section** with compelling headline and call-to-action buttons
+- **Brand Logos** showcase section
+- **Services Pills** displaying available services
+- **Benefits Cards Grid** with 6 key benefits
+- **How It Works** section with 4 steps
+- **Pricing Plans** with 3 tiers (Standard, Pro, Enterprise)
+- **FAQ Accordion** with common questions
+- **Footer** with company information and links
+
+## Design System
+
+### Colors
+- Background: `#F9F7F3` (cream)
+- Text Primary: `#1A1A17` (dark)
+- Text Secondary: `#5F5F5F` (gray)
+- Accent: `#FF6311` (orange)
+- Surface: `#FFFFFF` (white)
+- Success: `#5D5FEF` (blue)
+
+### Typography
+- Font Family: Inter (Google Fonts)
+- Weights: 400, 500, 600, 700, 800
 
 ## Getting Started
 
@@ -6,31 +34,63 @@ First, run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Project Structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+lexmont-nextjs/
+├── app/
+│   ├── globals.css      # Global styles and CSS variables
+│   ├── layout.tsx       # Root layout with metadata
+│   └── page.tsx         # Main page component
+├── components/
+│   ├── Header.tsx       # Fixed header with logo
+│   ├── Hero.tsx         # Hero section
+│   ├── BrandLogos.tsx   # Brand showcase
+│   ├── Services.tsx     # Services pills
+│   ├── Benefits.tsx     # Benefits cards grid
+│   ├── HowItWorks.tsx   # Process steps
+│   ├── Pricing.tsx      # Pricing plans
+│   ├── FAQ.tsx          # FAQ accordion
+│   └── Footer.tsx       # Footer section
+└── public/
+    └── logo.png         # Company logo
+```
 
-## Learn More
+## Components
 
-To learn more about Next.js, take a look at the following resources:
+All components are built with:
+- **TypeScript** for type safety
+- **Tailwind CSS** for utility styling
+- **Inline styles** for exact color matches
+- **Responsive design** for all screen sizes
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Build
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+To create a production build:
+
+```bash
+npm run build
+```
+
+To start the production server:
+
+```bash
+npm start
+```
+
+## Technologies Used
+
+- **Next.js 16** - React framework with Turbopack
+- **TypeScript** - Type-safe JavaScript
+- **Tailwind CSS** - Utility-first CSS framework
+- **Inter Font** - Modern sans-serif typeface
 
 ## Deploy on Vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new).
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Check out the [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
